@@ -1,0 +1,42 @@
+,TEXT,MC,TEXT,MC,NUM,MC,MC,NUM
+,Ticket_Subject,Priority(Low|Medium|High|Critical)[1],Issue_Description,Category(Hardware|Software|Network|Account)[1],Response_Time_Hours,Resolution_Status(Resolved|Pending|Escalated)[1],Customer_Satisfaction(Poor|Fair|Good|Excellent)[1],Days_To_Resolve
+TKT0001,Cannot access email,High,User unable to login to email account getting password error,Account,2,Resolved,Excellent,1
+TKT0002,Printer not working,Medium,Office printer showing offline status and not responding,Hardware,4,Resolved,Good,2
+TKT0003,Slow computer performance,Low,Computer taking long time to boot and programs running slowly,Software,8,Resolved,Fair,5
+TKT0004,Internet connection dropping,Critical,Network keeps disconnecting every few minutes affecting work,Network,1,Resolved,Excellent,1
+TKT0005,Software installation failure,Medium,Unable to install required software getting error code,Software,5,Pending,Fair,0
+TKT0006,Laptop screen flickering,High,Screen intermittently flickers and sometimes goes black,Hardware,3,Escalated,Poor,0
+TKT0007,Password reset request,Low,Forgot password and need access restored,Account,1,Resolved,Excellent,1
+TKT0008,VPN not connecting,High,Cannot connect to company VPN from home,Network,2,Resolved,Good,1
+TKT0009,Mouse not responding,Low,Wireless mouse stopped working tried new batteries,Hardware,6,Resolved,Good,2
+TKT0010,Application crashing,Critical,Critical business app crashes when opening reports,Software,1,Resolved,Excellent,2
+TKT0011,Keyboard keys stuck,Medium,Several keys on keyboard not registering properly,Hardware,4,Resolved,Fair,3
+TKT0012,Email sending failures,High,Emails bouncing back with delivery failure messages,Account,2,Pending,Fair,0
+TKT0013,Wifi weak signal,Medium,Poor wifi signal in conference room affecting meetings,Network,5,Escalated,Poor,0
+TKT0014,Cannot print documents,Low,Print jobs stuck in queue and not completing,Hardware,7,Resolved,Good,4
+TKT0015,Database connection error,Critical,Cannot access customer database system is down,Software,1,Resolved,Excellent,1
+TKT0016,Monitor display issues,Medium,Monitor showing distorted colors and lines,Hardware,4,Resolved,Good,2
+TKT0017,Two factor authentication problems,High,Not receiving verification codes to phone,Account,2,Resolved,Excellent,1
+TKT0018,Network drive unavailable,High,Cannot access shared network drive with important files,Network,3,Resolved,Good,2
+TKT0019,Antivirus scan freezing,Low,Computer freezes during scheduled antivirus scan,Software,9,Resolved,Fair,6
+TKT0020,Webcam not detected,Medium,Video conferencing app cannot detect built-in webcam,Hardware,5,Pending,Fair,0
+TKT0021,Account locked out,Critical,Account locked after failed login attempts need immediate access,Account,1,Resolved,Excellent,1
+TKT0022,Firewall blocking application,High,Firewall preventing necessary software from running,Network,2,Resolved,Good,1
+TKT0023,Software license expired,Medium,Application prompting that license has expired,Software,4,Resolved,Excellent,2
+TKT0024,Touchpad not working,Low,Laptop touchpad unresponsive using external mouse,Hardware,8,Resolved,Good,5
+TKT0025,Cannot delete emails,Low,Delete button not working in email client,Account,6,Resolved,Fair,3
+TKT0026,Bandwidth issues,High,Internet speed much slower than expected affecting productivity,Network,3,Escalated,Poor,0
+TKT0027,System update failed,Medium,Windows update stuck at certain percentage,Software,5,Resolved,Good,3
+TKT0028,Scanner malfunction,Low,Document scanner not feeding pages correctly,Hardware,7,Resolved,Good,4
+TKT0029,Multi-factor auth bypass,Critical,Urgent access needed MFA device lost,Account,1,Resolved,Good,1
+TKT0030,Port blocking issue,Medium,Specific network port blocked preventing application use,Network,4,Pending,Fair,0
+TKT0031,Blue screen errors,Critical,Computer showing blue screen and restarting randomly,Software,1,Escalated,Fair,0
+TKT0032,Headset audio problems,Low,Microphone not working during calls,Hardware,6,Resolved,Good,2
+TKT0033,Calendar sync issues,Medium,Calendar not syncing across devices,Account,5,Resolved,Excellent,2
+TKT0034,DNS resolution failure,High,Cannot reach certain websites getting DNS errors,Network,2,Resolved,Good,1
+TKT0035,Application permissions,Low,User needs elevated permissions for specific software,Software,8,Resolved,Fair,4
+TKT0036,External drive not recognized,Medium,USB external hard drive not showing up,Hardware,4,Resolved,Good,3
+TKT0037,Email attachment limit,Low,Cannot send large attachments via email,Account,7,Resolved,Excellent,3
+TKT0038,Proxy configuration error,High,Browser cannot connect through company proxy,Network,3,Resolved,Good,2
+TKT0039,Software compatibility issue,Medium,New software incompatible with operating system,Software,5,Pending,Fair,0
+TKT0040,Docking station problems,Low,Laptop not charging when connected to dock,Hardware,6,Resolved,Good,4

@@ -1,0 +1,82 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+version = '1.0-SNAPSHOT'
+
+application {
+    if (project.hasProperty('mainClass')) {
+        mainClass = project.property('mainClass').toString()
+    } else {
+        mainClass = 'Main'
+    }
+}
+
+run {
+    standardInput = System.in
+}
+
+jar {
+    manifest {
+        attributes 'Main-Class': 'Main'
+    }
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'com.google.code.gson:gson:2.8.9'
+    testImplementation 'junit:junit:4.13.1'
+}
+
+sourceSets {
+    main {
+        java {
+            srcDirs = ['FONTS']
+            exclude 'test/**'
+        }
+    }
+    test {
+        java {
+            srcDirs = ['FONTS']
+            include 'test/**'
+        }
+        resources {
+            srcDirs = ['FONTS/test']
+        }
+    }
+}
+
+test {
+    useJUnit()
+}
+
+task buildExe(type: Copy) {
+    dependsOn build
+
+    from('CLASS')
+    from('DriverAdmin')
+    from('DriverDistanciaBasica')
+    from('DriverDistanciaEuclidiana')
+    from('JUnit')
+
+    from('.') {
+        include 'DriverComplet.bat'
+        include 'DriverComplet.sh'
+        include 'Main.bat'
+        include 'Main.sh'
+        include 'index.txt'
+        include '*.txt'
+    }
+
+    into "$buildDir/EXE"
+}

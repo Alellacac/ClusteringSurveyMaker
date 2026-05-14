@@ -1,0 +1,16 @@
+,MC,MC
+,Algo(NO|SI)[1]<0>,No Se(Mucho|Molto|Masivo|Poco|Pettite)[1]<10000>
+user1,NO,Mucho
+user2,NO,Mucho
+user3,NO,Mucho
+user4,NO,Molto
+user5,NO,Masivo
+user6,NO,Masivo
+user7,SI,Masivo
+user8,SI,Masivo
+user9,SI,Poco
+user10,SI,Poco
+user11,SI,Poco
+user12,SI,Pettite
+user13,SI,Pettite
+user14,SI,Pettite

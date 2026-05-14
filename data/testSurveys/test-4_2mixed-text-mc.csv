@@ -1,0 +1,14 @@
+,NUM,TEXT,MC,TEXT,NUM
+,age,favorite_hobby,preferred_genre(Action|Comedy|Drama|Horror)[1],career_goals,years_experience
+user1,25,Gaming,Action,Developer,2.0
+user2,26,Games,Action,Coder,2.5
+user3,24,Video games,Action,Programmer,1.5
+user4,27,Playing games,Action,Engineer,3.0
+user5,45,Reading books and literature,Drama,I want to become an author and write novels professionally,15.0
+user6,46,Writing stories and poetry,Drama,My goal is to publish books and teach creative writing,16.0
+user7,44,Studying classic literature,Drama,I aspire to work as literary critic and university professor,14.0
+user8,47,Collecting rare books,Drama,Planning to open bookstore and host literary events regularly,17.0
+user9,35,Hiking,Comedy,Guide,8.0
+user10,36,Camping,Comedy,Ranger,9.0
+user11,34,Climbing,Comedy,Instructor,7.0
+user12,37,Trail running,Comedy,Coach,10.0

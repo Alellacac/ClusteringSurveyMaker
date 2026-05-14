@@ -1,0 +1,14 @@
+TYPE,NUM,MC
+Question,Score,Group(A|B|C)
+user1,8,A
+user2,7,B
+user3,5,C
+user4,9,A
+user5,6,B
+user6,4,C
+user7,8,A
+user8,5,B
+user9,3,C
+user10,7,A
+user11,6,B
+user12,2,C

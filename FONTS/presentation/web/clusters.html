@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Clusters de encuesta</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232563eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 6h14M5 12h14M5 18h10'/%3E%3Crect x='4' y='4' width='16' height='16' rx='2'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Clusters</h1>
+        <p class="description">Genera y consulta los clusters de la encuesta seleccionada.</p>
+    </header>
+    <main>
+        <div id="sessionInfo" class="description"></div>
+        <div id="clusterStatus" class="notice notice-muted hidden">Cargando encuesta...</div>
+        <section id="clusterSection" class="card stack hidden">
+            <div class="cluster-header">
+                <div>
+                    <h3 id="clusterSurveyTitle">Encuesta</h3>
+                    <p id="clusterSurveyMeta" class="description"></p>
+                </div>
+            </div>
+            <form id="clusterForm" class="cluster-form inline-inputs" autocomplete="off">
+                <label>
+                    <span>Algoritmo</span>
+                    <select id="clusterAlgorithm" required>
+                        <option value="kmeans">K-Means</option>
+                        <option value="kmedoids">K-Medoids</option>
+                        <option value="noopt">No optimizado</option>
+                    </select>
+                </label>
+                <label>
+                    <span>Estrategia</span>
+                    <select id="clusterStrategy" required>
+                        <option value="random">Aleatoria</option>
+                        <option value="plusplus">Plus Plus</option>
+                    </select>
+                </label>
+                <label>
+                    <span>k</span>
+                    <input type="number" id="clusterK" min="1" value="2" required />
+                </label>
+                <button type="submit" class="primary">Calcular cluster</button>
+            </form>
+            <div id="clusterMessages" class="notice notice-muted hidden"></div>
+            <div id="clusterEmpty" class="notice notice-muted hidden">
+                Todavía no hay clusters calculados para esta encuesta.
+            </div>
+            <div id="clusterList" class="cluster-list"></div>
+        </section>
+        <div class="admin-navigation">
+            <a href="/ui/surveys" class="ghost button-link">Volver al listado</a>
+            <button type="button" id="clustersSave" class="ghost">Guardar</button>
+            <button type="button" id="clustersExit" class="danger">Cerrar servidor</button>
+        </div>
+        <div id="pcaModal" class="modal-overlay hidden">
+            <div class="modal-content card">
+                <h3>Visualización PCA</h3>
+                <div class="pca-image-wrapper">
+                    <div class="pca-image-viewport">
+                        <img id="pcaImage" src="" alt="PCA del cluster" />
+                    </div>
+                </div>
+                <div class="button-row">
+                    <button type="button" id="pcaClose" class="primary">Cerrar</button>
+                </div>
+            </div>
+        </div>
+        <div id="jsonModal" class="modal-overlay hidden">
+            <div class="modal-content card">
+                <h3>Detalle del cluster (JSON)</h3>
+                <pre id="jsonContent" class="code-block"></pre>
+                <div class="button-row">
+                    <button type="button" id="jsonClose" class="primary">Cerrar</button>
+                </div>
+            </div>
+        </div>
+        <div id="tableModal" class="modal-overlay hidden">
+            <div class="modal-content card">
+                <h3>Clusters y prototipos</h3>
+                <div id="tableMeta" class="table-meta"></div>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Prototipo</th>
+                                <th>Respondedores</th>
+                                <th>Centroide (resumen)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody"></tbody>
+                    </table>
+                </div>
+                <div class="button-row">
+                    <button type="button" id="tableClose" class="primary">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="/static/clusters.js"></script>
+</body>
+</html>

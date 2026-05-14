@@ -1,0 +1,14 @@
+TYPE,TEXT,TEXT,NUM
+Question,Comment1,Comment2,Score
+user1,Great job!,Excellent,9
+user2,,Very good,8
+user3,Not good,,3
+user4,Okay,Average,6
+user5,,,
+user6,Superb,Perfect,10
+user7,Disappointing,Not happy,2
+user8,Good,Well done,7
+user9,,Okay,5
+user10,Average,,4
+user11,Very bad,Awful,1
+user12,Like it,Would buy again,8

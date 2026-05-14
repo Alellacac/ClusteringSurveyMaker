@@ -1,0 +1,17 @@
+This folder contains the source code for the project.
+
+>domain: Contains the main classes of the project.
+
+>domaincontrollers: Contains the controllers for the main classes of the project.
+
+>drivers: Contains the drivers of the project.
+
+>lib: Contain the binay files to compile the project.
+
+>persistence: Contains the the persistence layer code, which is responsible for importing surveys and exporting surveys/clusters.
+
+>presentation: Contains the the presentation layer code.
+
+>stubs: Contains the stubs tests of the project.
+
+>test: Contains the junit tests of the project.

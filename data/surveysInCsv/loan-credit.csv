@@ -1,0 +1,3 @@
+,MC,MC,MC,MC,MC,NUM,NUM,NUM,NUM,MC,MC
+,Gender(Male|Female)[1],Married(Yes|No)[1],Dependents(0|1|2|3+)[1],Education(Graduate|Not Graduate)[1],Self_Employed(Yes|No)[1],ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History(0|1)[1],Property_Area(Urban|Semiurban|Rural)[1]
+LP001002,Male,No,0,Graduate,No,5849,0,,360,1,Urban

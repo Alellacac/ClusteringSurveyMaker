@@ -1,0 +1,42 @@
+Distribution of classes among the different partners
+- Cluster: 
+	Kevin Moreno Hidalgo, Victor Ariño, Roc Codina
+- Prototype: 
+	Victor Ariño, Roc Codina
+- Survey:
+	Alvaro Franco
+- Question: 
+	Alvaro Franco
+- Response: 
+	Kevin Moreno, Alex Llamas 
+- Person: 
+	Alex Llamas 
+- ViewConsole: 
+	Alex Llamas 
+- CtrlPresentation: 
+	Alex Llamas, Alvaro Franco 
+- CtrlDomainGeneral: 
+	Kevin Moreno, Alvaro Franco, Alex Llamas, Victor Ariño, Roc Codina
+- CtrlPersistance: 
+	Kevin Moreno, Victor Ariño
+- PCA: 
+	Alex Llamas
+- Server: + web:
+	Alvaro Franco
+- ClusterNoOpt:
+	Victor Ariño, Kevin Moreno
+- ClusterFactory:
+	Kevin Moreno
+- TextResponse:
+	Kevin Moreno, Alex Llamas
+- NumericResponse:
+	Kevin Moreno, Alex Llamas
+- AppExceptions:
+	Kevin Moreno
+
+Note: 
+The commits of ‘Alellacac’ corresponds to Alex Llamas.
+The commits of ‘=’ and ‘AlvaroFrancoHackUPC1’ corresponds to Alvaro Franco.
+The commits of ‘Kevin’(marikevin7@gmail.com) corresponds to Kevin Moreno Hidalgo.
+The commits of ‘VectorPointer’ corresponds to Victor Ariño.
+

@@ -1,0 +1,42 @@
+,MC,MC,TEXT,NUM,MC,MC,NUM,MC
+,Meal_Type(Breakfast|Lunch|Dinner|Brunch)[1],Service_Quality(Poor|Fair|Good|Excellent)[1],Comments,Overall_Rating,Food_Quality(Poor|Fair|Good|Excellent)[1],Ambiance(Poor|Fair|Good|Excellent)[1],Wait_Time_Minutes,Return_Visit(Yes|No|Maybe)[1]
+CUST001,Dinner,Excellent,The pasta was perfectly cooked and our server was attentive and friendly,5,Excellent,Excellent,15,Yes
+CUST002,Lunch,Fair,Food was cold when it arrived and service was slow,2,Fair,Good,45,No
+CUST003,Brunch,Good,Nice atmosphere but the eggs were overcooked,3,Fair,Excellent,20,Maybe
+CUST004,Dinner,Excellent,Best steak I have had in years and wine selection was impressive,5,Excellent,Excellent,10,Yes
+CUST005,Breakfast,Good,Quick service and good coffee but limited menu options,4,Good,Good,12,Yes
+CUST006,Lunch,Poor,Waited too long and order was incorrect,1,Poor,Fair,60,No
+CUST007,Dinner,Excellent,Romantic setting perfect for our anniversary celebration,5,Excellent,Excellent,18,Yes
+CUST008,Brunch,Good,Good food but restaurant was too noisy,4,Good,Fair,25,Maybe
+CUST009,Lunch,Excellent,Healthy options and friendly staff made for great experience,5,Excellent,Good,15,Yes
+CUST010,Dinner,Fair,Overpriced for the portion sizes we received,3,Fair,Good,30,Maybe
+CUST011,Breakfast,Excellent,Delicious pancakes and fresh orange juice,5,Excellent,Good,10,Yes
+CUST012,Lunch,Good,Solid meal but nothing exceptional,4,Good,Good,20,Maybe
+CUST013,Dinner,Poor,Stale bread and undercooked chicken,2,Poor,Fair,35,No
+CUST014,Brunch,Excellent,Creative menu items and excellent presentation,5,Excellent,Excellent,22,Yes
+CUST015,Lunch,Good,Quick lunch option with reasonable prices,4,Good,Fair,18,Yes
+CUST016,Dinner,Excellent,Outstanding dessert and attentive service,5,Excellent,Excellent,12,Yes
+CUST017,Breakfast,Fair,Coffee was bitter and toast was burnt,2,Fair,Good,15,No
+CUST018,Lunch,Good,Fresh ingredients and good vegetarian options,4,Good,Good,25,Yes
+CUST019,Dinner,Excellent,Seafood was incredibly fresh and well prepared,5,Excellent,Excellent,20,Yes
+CUST020,Brunch,Poor,Long wait for table and mediocre food,2,Fair,Poor,55,No
+CUST021,Lunch,Excellent,Fast service and delicious sandwiches,5,Excellent,Good,10,Yes
+CUST022,Dinner,Good,Nice place but music was too loud,4,Good,Fair,28,Maybe
+CUST023,Breakfast,Excellent,Best breakfast spot in town with friendly staff,5,Excellent,Excellent,8,Yes
+CUST024,Lunch,Fair,Average food at average prices,3,Fair,Fair,22,Maybe
+CUST025,Dinner,Excellent,Special occasion made perfect by wonderful staff,5,Excellent,Excellent,15,Yes
+CUST026,Brunch,Good,Good variety but wish portions were larger,4,Good,Good,30,Maybe
+CUST027,Lunch,Excellent,Healthy salads and great daily specials,5,Excellent,Good,12,Yes
+CUST028,Dinner,Poor,Food poisoning after eating the fish,1,Poor,Good,25,No
+CUST029,Breakfast,Good,Cozy atmosphere and good value for money,4,Good,Excellent,16,Yes
+CUST030,Lunch,Excellent,Business lunch was productive and food was great,5,Excellent,Good,18,Yes
+CUST031,Dinner,Fair,Service was rushed and felt pressured to leave,3,Fair,Fair,20,No
+CUST032,Brunch,Excellent,Mimosas were perfect and food presentation was beautiful,5,Excellent,Excellent,25,Yes
+CUST033,Lunch,Good,Convenient location and consistently good,4,Good,Good,15,Yes
+CUST034,Dinner,Excellent,Chef accommodated dietary restrictions perfectly,5,Excellent,Excellent,22,Yes
+CUST035,Breakfast,Poor,Dirty silverware and rude server,2,Fair,Poor,40,No
+CUST036,Lunch,Good,Quick bite with decent quality,4,Good,Fair,14,Maybe
+CUST037,Dinner,Excellent,Romantic lighting and exceptional wine pairing,5,Excellent,Excellent,17,Yes
+CUST038,Brunch,Fair,Waited long time but food was okay,3,Fair,Good,48,Maybe
+CUST039,Lunch,Excellent,Fresh and flavorful with great presentation,5,Excellent,Good,19,Yes
+CUST040,Dinner,Good,Nice experience but dessert was disappointing,4,Good,Excellent,26,Maybe

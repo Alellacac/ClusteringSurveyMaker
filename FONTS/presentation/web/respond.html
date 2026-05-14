@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Responder encuesta</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232563eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 6h14M5 12h14M5 18h10'/%3E%3Crect x='4' y='4' width='16' height='16' rx='2'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Responder encuesta</h1>
+        <p class="description">Responde a todas las preguntas de la encuesta seleccionada.</p>
+    </header>
+    <main>
+        <div id="sessionInfo" class="description"></div>
+        <div class="button-row">
+            <button type="button" id="respondSave" class="ghost">Guardar</button>
+        </div>
+        <div id="respondStatus" class="notice notice-muted">
+            Cargando encuesta...
+        </div>
+        <div id="respondAnswerForm" class="card stack respond-form hidden">
+            <div class="respond-header">
+                <h3 id="respondSurveyTitle">Encuesta</h3>
+                <p id="respondSurveyMeta" class="description"></p>
+            </div>
+            <div id="respondQuestionsList" class="respond-questions-list"></div>
+            <div class="respond-submit-row">
+                <button type="button" id="respondSubmitAll" class="primary">Enviar todas las respuestas</button>
+            </div>
+        </div>
+        <div class="admin-navigation">
+            <a href="/ui/surveys" class="ghost button-link">Volver al listado</a>
+        </div>
+    </main>
+    <script src="/static/respond.js"></script>
+</body>
+</html>

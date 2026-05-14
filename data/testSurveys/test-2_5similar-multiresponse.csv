@@ -1,0 +1,16 @@
+,MC,MC
+,Algo(NO|ON|SI|IS)[1],No Se(AB|BA|CD|DC)[1]
+user1,ON,AB
+user2,NO,AB
+user3,NO,AB
+user4,NO,CD
+user5,ON,DC
+user6,ON,DC
+user7,SI,DC
+user8,SI,DC
+user9,IS,DC
+user10,IS,DC
+user11,IS,DC
+user12,IS,DC
+user13,IS,DC
+user14,IS,DC

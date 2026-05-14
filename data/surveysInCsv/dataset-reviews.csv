@@ -1,0 +1,42 @@
+,MC,TEXT,TEXT,NUM,MC,NUM,MC,MC
+,Product_Category(Electronics|Clothing|Home|Beauty|Books)[1],Review_Title,Review_Text,Rating,Verified_Purchase(Yes|No)[1],Helpfulness_Votes,Recommend(Yes|No)[1],Customer_Type(New|Regular|Frequent)[1]
+REV00001,Electronics,Great quality headphones,These headphones have amazing sound quality and are very comfortable for long listening sessions,5,Yes,45,Yes,Regular
+REV00002,Clothing,Disappointed with sizing,The shirt runs very small and the fabric feels cheap compared to the price,2,Yes,12,No,New
+REV00003,Home,Perfect coffee maker,Makes excellent coffee every morning and is easy to clean,5,Yes,89,Yes,Frequent
+REV00004,Beauty,Not worth the hype,The serum did not work as advertised and caused some irritation on my sensitive skin,2,Yes,23,No,Regular
+REV00005,Books,Captivating read,Could not put this book down! The plot twists kept me engaged until the very end,5,Yes,156,Yes,Frequent
+REV00006,Electronics,Battery life issues,The tablet is fast but the battery drains too quickly even with minimal use,3,Yes,34,No,New
+REV00007,Clothing,Love these jeans,Perfect fit and great quality denim that looks stylish and feels comfortable,5,Yes,67,Yes,Frequent
+REV00008,Home,Leaking problem,The blender works well but started leaking after two weeks of use,2,Yes,28,No,Regular
+REV00009,Beauty,Amazing results,My skin looks so much brighter and smoother after using this cream for a month,5,Yes,112,Yes,Frequent
+REV00010,Books,Boring and slow,The story dragged on and I found the characters uninteresting,2,No,8,No,New
+REV00011,Electronics,Best smartphone ever,The camera quality is incredible and the performance is lightning fast,5,Yes,234,Yes,Frequent
+REV00012,Clothing,Good value for money,Nice dress for the price though the stitching could be better,4,Yes,41,Yes,Regular
+REV00013,Home,Noisy operation,The vacuum cleaner has good suction but it is extremely loud,3,Yes,19,No,New
+REV00014,Beauty,Holy grail product,This mascara gives amazing volume and length without clumping,5,Yes,178,Yes,Frequent
+REV00015,Books,Informative guide,Very helpful tips and well organized content for beginners,4,Yes,92,Yes,Regular
+REV00016,Electronics,Screen cracked easily,The phone screen cracked from a small drop despite having a case,1,Yes,56,No,New
+REV00017,Clothing,Comfortable sneakers,Great for running and walking with excellent arch support,5,Yes,145,Yes,Frequent
+REV00018,Home,Poor quality materials,The furniture looks nice but feels flimsy and cheaply made,2,Yes,31,No,Regular
+REV00019,Beauty,Decent product,Works okay but nothing special compared to other brands,3,Yes,14,No,New
+REV00020,Books,Educational masterpiece,Learned so much from this book and highly recommend it to everyone,5,Yes,203,Yes,Frequent
+REV00021,Electronics,Overheating issues,The laptop gets extremely hot during normal use which is concerning,2,Yes,47,No,Regular
+REV00022,Clothing,Perfect summer dress,Light fabric and beautiful print perfect for warm weather,5,Yes,88,Yes,Frequent
+REV00023,Home,Easy to assemble,The bookshelf was simple to put together and looks great in my room,4,Yes,63,Yes,Regular
+REV00024,Beauty,Allergic reaction,Broke out in hives after using this product unfortunately,1,Yes,22,No,New
+REV00025,Books,Page turner thriller,Suspenseful from start to finish with a shocking ending,5,Yes,167,Yes,Frequent
+REV00026,Electronics,Good for basic use,The camera is fine for casual photography but lacks advanced features,3,Yes,29,No,Regular
+REV00027,Clothing,Poor fabric quality,The material pilled after just one wash very disappointing,2,Yes,18,No,New
+REV00028,Home,Energy efficient appliance,Saves money on electricity bills and works perfectly,5,Yes,94,Yes,Frequent
+REV00029,Beauty,Nice fragrance,Smells wonderful and lasts all day without being overpowering,4,Yes,71,Yes,Regular
+REV00030,Books,Too technical,Very difficult to understand for non-experts in the field,2,No,11,No,New
+REV00031,Electronics,Excellent value,Great features for the price point highly satisfied with this purchase,5,Yes,189,Yes,Frequent
+REV00032,Clothing,Runs large,Had to return for a smaller size but otherwise nice quality,3,Yes,25,No,Regular
+REV00033,Home,Sturdy construction,Well built and durable feels like it will last many years,5,Yes,106,Yes,Frequent
+REV00034,Beauty,Drying formula,Made my skin feel tight and uncomfortable would not repurchase,2,Yes,16,No,New
+REV00035,Books,Inspiring story,Motivational and uplifting changed my perspective on life,5,Yes,142,Yes,Frequent
+REV00036,Electronics,Connectivity problems,WiFi keeps dropping and Bluetooth pairing is unreliable,2,Yes,38,No,Regular
+REV00037,Clothing,Stylish and practical,Love the design and it has plenty of pockets for storage,5,Yes,81,Yes,Frequent
+REV00038,Home,Difficult to clean,Food gets stuck in crevices and is hard to remove,3,Yes,27,No,New
+REV00039,Beauty,Amazing coverage,Conceals imperfections perfectly without looking cakey,5,Yes,158,Yes,Frequent
+REV00040,Books,Confusing plot,Hard to follow the storyline with too many characters,2,No,9,No,New

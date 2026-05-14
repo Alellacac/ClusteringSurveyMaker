@@ -1,0 +1,8 @@
+,MC,MC,MC,MC,NUM
+,Color(Fuerte|Suave)[1],Tamaño(Grande|Pequeño)[1],Peso(Grande|Pequeño)[1],Durabilidad(Alta|Baja)[1],Precio
+C001,Fuerte,Grande,Grande,Alta,1000
+C002,Fuerte,Grande,Grande,Alta,1000
+C003,Fuerte,Grande,Grande,Alta,1000
+C004,Suave,Pequeño,Pequeño,Baja,200
+C005,Suave,Pequeño,Pequeño,Baja,200
+C006,Suave,Pequeño,Pequeño,Baja,200

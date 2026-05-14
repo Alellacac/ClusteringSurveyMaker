@@ -1,0 +1,42 @@
+,TEXT,MC,TEXT,NUM,MC,MC,NUM,MC
+,Job_Title,Department(Sales|IT|HR|Finance|Marketing|Operations)[1],Feedback_Comment,Satisfaction_Score,Work_Life_Balance(Poor|Fair|Good|Excellent)[1],Management_Quality(Poor|Fair|Good|Excellent)[1],Years_Employed,Recommend_Company(Yes|No|Maybe)[1]
+EMP001,Software Engineer,IT,Great team culture and interesting projects to work on,8,Good,Excellent,3,Yes
+EMP002,Sales Associate,Sales,Commission structure needs improvement but good training programs,6,Fair,Good,1,Maybe
+EMP003,HR Specialist,HR,Supportive management and good benefits package,9,Excellent,Excellent,5,Yes
+EMP004,Financial Analyst,Finance,Too much overtime and unrealistic deadlines,4,Poor,Fair,2,No
+EMP005,Marketing Manager,Marketing,Creative freedom is appreciated and team is collaborative,8,Good,Good,4,Yes
+EMP006,Operations Coordinator,Operations,Processes are outdated and need modernization,5,Fair,Fair,3,Maybe
+EMP007,Senior Developer,IT,Excellent growth opportunities and competitive salary,9,Excellent,Excellent,6,Yes
+EMP008,Sales Manager,Sales,High pressure environment but rewarding when targets are met,7,Fair,Good,8,Yes
+EMP009,Recruiter,HR,Too much bureaucracy slows down hiring process,5,Good,Fair,2,Maybe
+EMP010,Accountant,Finance,Stable job with reasonable workload and good colleagues,7,Good,Good,4,Yes
+EMP011,Content Writer,Marketing,Management micromanages too much reducing creativity,4,Fair,Poor,1,No
+EMP012,Logistics Specialist,Operations,Good work environment but salary below market rate,6,Good,Good,3,Maybe
+EMP013,Data Scientist,IT,Cutting edge technology stack and supportive team,9,Excellent,Excellent,2,Yes
+EMP014,Regional Sales Director,Sales,Strong leadership opportunities but travel is exhausting,7,Fair,Excellent,10,Yes
+EMP015,Benefits Administrator,HR,Clear career path and management listens to feedback,8,Good,Excellent,4,Yes
+EMP016,Tax Consultant,Finance,Seasonal stress is intense but compensation is fair,6,Fair,Good,5,Maybe
+EMP017,Social Media Manager,Marketing,Fun projects and flexible work hours,8,Excellent,Good,2,Yes
+EMP018,Warehouse Supervisor,Operations,Safety protocols need improvement and equipment is old,4,Poor,Fair,6,No
+EMP019,Systems Administrator,IT,On-call rotation is demanding but team is excellent,7,Good,Good,4,Yes
+EMP020,Business Development Rep,Sales,Great mentorship program for new employees,8,Good,Excellent,1,Yes
+EMP021,Training Coordinator,HR,Lack of resources makes job difficult,5,Fair,Fair,3,Maybe
+EMP022,Budget Analyst,Finance,Interesting work but advancement opportunities are limited,6,Good,Fair,3,Maybe
+EMP023,Brand Manager,Marketing,Innovative company culture encourages new ideas,9,Excellent,Excellent,5,Yes
+EMP024,Supply Chain Analyst,Operations,Good benefits but workload is unevenly distributed,6,Fair,Good,2,Maybe
+EMP025,DevOps Engineer,IT,Great tech stack and remote work flexibility,9,Excellent,Excellent,3,Yes
+EMP026,Account Executive,Sales,Competitive atmosphere can be stressful at times,6,Fair,Good,2,Maybe
+EMP027,Compensation Analyst,HR,Management values employee input and fair pay structure,8,Good,Excellent,4,Yes
+EMP028,Auditor,Finance,Repetitive tasks but good work-life balance,6,Good,Good,5,Maybe
+EMP029,Digital Marketing Specialist,Marketing,Exciting campaigns and supportive team environment,8,Good,Good,2,Yes
+EMP030,Inventory Manager,Operations,Outdated systems make tracking difficult,5,Fair,Fair,4,No
+EMP031,Network Engineer,IT,Challenging problems keep work interesting,8,Good,Excellent,5,Yes
+EMP032,Inside Sales Rep,Sales,Good training but base salary is low,5,Fair,Good,1,Maybe
+EMP033,Payroll Specialist,HR,Accurate and timely processes appreciated by staff,7,Good,Good,6,Yes
+EMP034,Financial Controller,Finance,Heavy responsibility but rewarding leadership role,8,Fair,Excellent,12,Yes
+EMP035,SEO Specialist,Marketing,Results-driven culture motivates performance,7,Good,Good,3,Yes
+EMP036,Distribution Manager,Operations,Need better communication between departments,6,Fair,Fair,5,Maybe
+EMP037,Security Analyst,IT,Critical work with good recognition from management,8,Good,Excellent,4,Yes
+EMP038,Territory Manager,Sales,Autonomy to manage region as I see fit,8,Good,Good,7,Yes
+EMP039,Employee Relations Manager,HR,Challenging cases but fulfilling to help resolve issues,7,Good,Good,8,Yes
+EMP040,Investment Analyst,Finance,Fast-paced environment with steep learning curve,7,Fair,Good,2,Yes

@@ -1,0 +1,44 @@
+In this directory are the different folders of our project, a file with the team description, and the README.
+
+>DOCS: All documentation specified in the regulations.
+
+>EXE:  All the resources and classes needed to run the program. 
+
+>FONTS: This folder contains the source code for the project.
+
+
+>data: Contains the data that we have used and is the defect route to save/import the data. 
+
+>config.properties: Configuration file containing application settings. 
+
+
+>doxygen: Doxygen-generated documentation.
+
+
+
+>gradle: Gradle wrapper files and scripts.
+
+>gradlew: Unix shell script to run Gradle tasks.
+
+>gradlew.bat: Windows batch script to run Gradle tasks.
+
+>settings.gradle: Gradle project settings.
+
+>build.gradle: Gradle build configuration.
+
+>GradlePOC-1.0-SNAPSHOT: Folder containing the compiled Gradle build outputs and temporary files.
+
+
+
+>EQUIP.txt: File containing team member information.
+
+
+>run.sh: Unix shell script to execute the program.
+
+>run-win.sh: Windows batch script to execute the program. 
+
+>test.sh: Shell script to run automated tests. 
+
+>README.md: Project overview and instructions.
+
+

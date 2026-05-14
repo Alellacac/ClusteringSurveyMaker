@@ -1,0 +1,24 @@
+
+This folder contains the documentation of the project.
+
+>PROP Documentation.pdf: The main technical documentation of our proyect, cointaining everything separated by chapters (it also has a copy of the User Manual). 
+
+>User manual.pdf: A comprehensive guide providing step-by-step instructions on how to operate the application. 
+
+>DomainDiagram.html: Diagram of the domain layer of our project.
+
+>PesistanceDiagram.html: Diagram of the persistance layer of our project.
+
+>PresentationDiagram.html: Diagram of the presentation layer of our project.
+
+>ServerRepresentativeDiagram.png: A representitive diagram to visualize how the server works.
+
+>distributionOfClasses.txt: Distribution of the author of each class.
+
+>UseCasesDiagram.png: Diagram cases of the project.
+
+>Doxygen: Contains the comments for all the different functions and variables of our classes
+
+
+
+

@@ -1,0 +1,10 @@
+TYPE,TEXT,TEXT
+Question,Response1,Response2
+user1,Identical answer,Identical answer
+user2,Identical answer,Identical answer
+user3,Identical answer,Identical answer
+user4,Identical answer,Identical answer
+user5,Unique answer 1,Unique answer 2
+user6,Unique answer 3,Unique answer 4
+user7,Unique answer 5,Unique answer 6
+user8,Unique answer 7,Unique answer 8

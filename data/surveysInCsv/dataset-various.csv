@@ -1,0 +1,108 @@
+,NUM,TEXT,MC,TEXT,NUM
+,age,favorite_hobby,preferred_genre(Action|Comedy|Drama|Horror)[1],career_goals,years_experience
+user1,25,Gaming,Action,Developer,2.0
+user2,26,Games,Action,Coder,2.5
+user3,24,Video games,Action,Programmer,1.5
+user4,27,Playing games,Action,Engineer,3.0
+user5,45,Reading books and literature,Drama,I want to become an author and write novels professionally,15.0
+user6,46,Writing stories and poetry,Drama,My goal is to publish books and teach creative writing,16.0
+user7,44,Studying classic literature,Drama,I aspire to work as literary critic and university professor,14.0
+user8,47,Collecting rare books,Drama,Planning to open bookstore and host literary events regularly,17.0
+user9,35,Hiking,Comedy,Guide,8.0
+user10,36,Camping,Comedy,Ranger,9.0
+user11,34,Climbing,Comedy,Instructor,7.0
+user12,37,Trail running,Comedy,Coach,10.0
+user13,29,Paintball,Action,Tournament organizer,5.0
+user14,30,Airsoft,Action,Tactical trainer,6.0
+user15,28,Laser tag,Action,Arena manager,4.0
+user16,31,Go-kart racing,Action,Racing instructor,7.0
+user17,48,Theater performances,Drama,Drama teacher,18.0
+user18,49,Film analysis,Drama,Film critic,19.0
+user19,50,Screenplay reading,Drama,Script consultant,20.0
+user20,51,Character acting,Drama,Acting coach,21.0
+user21,38,Cartoon animation,Comedy,Animator,11.0
+user22,39,Comic strips,Comedy,Cartoonist,12.0
+user23,40,Funny sketches,Comedy,Sketch artist,13.0
+user24,41,Comedy writing,Comedy,Joke writer,14.0
+user25,22,Haunted attractions,Horror,Scare actor,0.5
+user26,23,Horror makeup,Horror,Special effects makeup artist,1.0
+user27,21,Creepy music,Horror,Dark ambient composer,0.0
+user28,20,Spooky stories,Horror,Creepypasta narrator,0.0
+user29,32,Fencing,Action,Fencing coach,8.5
+user30,33,Archery,Action,Archery instructor,9.5
+user31,34,Shooting sports,Action,Range safety officer,10.5
+user32,35,Axe throwing,Action,Throwing coach,11.5
+user33,52,Stage design,Drama,Set designer,22.0
+user34,53,Costume design,Drama,Wardrobe supervisor,23.0
+user35,54,Lighting design,Drama,Technical director,24.0
+user36,55,Sound design,Drama,Audio engineer,25.0
+user37,42,Comedy podcasts,Comedy,Podcast host,15.5
+user38,43,Funny voices,Comedy,Voice comedian,16.5
+user39,44,Parody songs,Comedy,Musical parodist,17.5
+user40,45,Satire writing,Comedy,Satirical columnist,18.5
+user41,24,Horror board games,Horror,Game designer,2.0
+user42,25,Scary VR experiences,Horror,VR developer,3.0
+user43,26,Dark fantasy art,Horror,Concept artist,4.0
+user44,27,Gothic literature,Horror,Gothic fiction author,5.0
+user45,36,Wakeboarding,Action,Water sports instructor,12.0
+user46,37,Kitesurfing,Action,Kite instructor,13.0
+user47,38,Jet skiing,Action,Water safety coordinator,14.0
+user48,39,White water rafting,Action,River guide,15.0
+user49,56,Dramatic monologues,Drama,Performance artist,26.0
+user50,57,Method acting,Drama,Acting workshop leader,27.0
+user51,58,Voice modulation,Drama,Voice trainer,28.0
+user52,59,Movement theater,Drama,Movement coach,29.0
+user53,46,Prank videos,Comedy,Viral content creator,19.5
+user54,47,Reaction videos,Comedy,YouTube personality,20.5
+user55,48,Funny commentary,Comedy,Sports commentator,21.5
+user56,49,Humorous reviews,Comedy,Product reviewer,22.5
+user57,28,Slasher films,Horror,Horror editor,6.0
+user58,29,Psychological thrillers,Horror,Thriller writer,7.0
+user59,30,Supernatural shows,Horror,TV series writer,8.0
+user60,31,Horror anthologies,Horror,Anthology curator,9.0
+user61,40,Paragliding,Action,Paragliding pilot,16.0
+user62,41,Hang gliding,Action,Flight instructor,17.0
+user63,42,Hot air ballooning,Action,Balloon pilot,18.0
+user64,43,Aerobatics,Action,Stunt pilot,19.0
+user65,60,Period literature,Drama,Literary historian,30.0
+user66,61,Shakespearean study,Drama,Shakespeare scholar,31.0
+user67,62,Greek tragedy,Drama,Classical studies professor,32.0
+user68,63,Contemporary drama,Drama,Modern theater director,33.0
+user69,50,Stand-up specials,Comedy,Special producer,23.5
+user70,51,Comedy tours,Comedy,Tour manager,24.5
+user71,52,Improv games,Comedy,Improv coach,25.5
+user72,53,Comedy workshops,Comedy,Workshop facilitator,26.5
+user73,32,Folklore horror,Horror,Folklore researcher,10.0
+user74,33,Urban legends,Horror,Legend collector,11.0
+user75,34,Ritual studies,Horror,Occult historian,12.0
+user76,35,Monster movies,Horror,Monster effects designer,13.0
+user77,44,Speedboat racing,Action,Powerboat racer,20.0
+user78,45,Dirt biking,Action,Off-road instructor,21.0
+user79,46,ATV riding,Action,Trail maintenance,22.0
+user80,47,Rally racing,Action,Rally navigator,23.0
+user81,64,Opera composition,Drama,Opera composer,34.0
+user82,65,Ballet choreography,Drama,Ballet director,35.0
+user83,66,Contemporary dance,Drama,Dance company founder,36.0
+user84,67,Experimental theater,Drama,Avant-garde director,37.0
+user85,54,Late night shows,Comedy,Late night writer,27.5
+user86,55,Game show hosting,Comedy,Game show host,28.5
+user87,56,Variety shows,Comedy,Variety producer,29.5
+user88,57,Comedy documentaries,Comedy,Documentary filmmaker,30.5
+user89,36,Witchcraft history,Horror,Witch trial historian,14.0
+user90,37,Haunted locations,Horror,Ghost tour operator,15.0
+user91,38,Dark tourism,Horror,Dark tour guide,16.0
+user92,39,Macabre art,Horror,Dark art gallery owner,17.0
+user93,48,Cliff diving,Action,Diving champion,24.0
+user94,49,Canyoneering,Action,Canyon guide,25.0
+user95,50,Spelunking,Action,Cave explorer,26.0
+user96,51,Deep sea diving,Action,Marine biologist,27.0
+user97,68,Tragic plays,Drama,Tragedy specialist,38.0
+user98,69,Emotional cinema,Drama,Drama film producer,39.0
+user99,70,Biographical theater,Drama,Biographical playwright,40.0
+user100,71,Literary adaptations,Drama,Adaptation screenwriter,41.0
+user101,58,Roast battles,Comedy,Roast battle host,31.5
+user102,59,Prop comedy,Comedy,Prop comedian,32.5
+user103,60,Physical comedy,Comedy,Physical comedian,33.5
+user104,61,Observational humor,Comedy,Observational comic,34.5
+user105,25,Wilderness survival,Action,Survival expert,3.5
+user106,26,Orienteering,Action,Navigation instructor,4.5

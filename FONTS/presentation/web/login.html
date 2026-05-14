@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Encuestas activas - Login</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232563eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 6h14M5 12h14M5 18h10'/%3E%3Crect x='4' y='4' width='16' height='16' rx='2'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Inicio de sesion</h1>
+        <p class="description">Accede con tu usuario para administrar o responder encuestas activas y, a continuacion, revisa el listado completo filtrable.</p>
+    </header>
+    <main>
+        <section>
+            <h2>Login</h2>
+            <form id="loginForm" class="stack">
+                <label>
+                    <span>Usuario</span>
+                    <input id="username" name="username" placeholder="usuario" autocomplete="off" required maxlength="25" />
+                </label>
+                <div class="radio-group">
+                    <label><input type="radio" name="mode" value="RESPONDER" checked /> Responder</label>
+                    <label><input type="radio" name="mode" value="ADMIN" /> Admin</label>
+                </div>
+                <div class="actions">
+                    <button type="submit" class="primary">Entrar</button>
+                    <button type="button" id="exitLogin" class="danger">Cerrar Servidor</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="/static/login.js"></script>
+</body>
+</html>

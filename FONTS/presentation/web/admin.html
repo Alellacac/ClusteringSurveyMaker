@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Modificar/Consultar encuesta</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232563eb' stroke-width='2' stroke-linecap='round' stroke-linejoin=round'%3E%3Cpath d='M5 6h14M5 12h14M5 18h10'/%3E%3Crect x='4' y='4' width='16' height='16' rx='2'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Modificar/Consultar encuesta</h1>
+        <p class="description">Edita la encuesta seleccionada: añade preguntas, consulta las respuestas, exporta la encuesta o elimina la encuesta.</p>
+    </header>
+    <main>
+        <div id="sessionInfo" class="description"></div>
+        <div id="adminStatus" class="notice notice-muted">
+            Cargando encuesta...
+        </div>
+        <section id="adminEditSection" class="card stack hidden">
+            <div class="admin-edit-header">
+                <div>
+                    <h3 id="adminCurrentTitle">Encuesta</h3>
+                    <p id="adminCurrentMeta" class="description"></p>
+                </div>
+                <div class="button-row">
+                    <button type="button" id="adminDelete" class="danger">Eliminar encuesta</button>
+                </div>
+            </div>
+            <form id="adminQuestionForm" class="question-form" autocomplete="off">
+                <div class="inline-inputs">
+                    <label class="full-width">
+                        <span>Enunciado de la pregunta</span>
+                        <input type="text" id="adminQuestionTitle" placeholder="Escribe aqui el texto de la pregunta" required />
+                    </label>
+                    <label>
+                        <span>Tipo de pregunta</span>
+                        <select id="adminQuestionType" required>
+                            <option value="text" selected>Texto libre</option>
+                            <option value="numeric">Numerica</option>
+                            <option value="choice">Opcion multiple</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span>Peso</span>
+                        <input type="text" id="adminQuestionWeight" inputmode="decimal" pattern="^[0-9]+([.][0-9]+)?$" placeholder="Ej: 1.0" value="1.0" required />
+                    </label>
+                </div>
+                <div id="adminChoiceFields" class="choice-builder hidden">
+                    <div class="choice-builder-header">
+                        <h4>Configurar opciones de respuesta</h4>
+                        <p class="description">Añade las opciones que podran seleccionar los encuestados.</p>
+                    </div>
+                    <div id="adminOptionsList" class="options-list"></div>
+                    <div class="add-option-row">
+                        <input type="text" id="adminNewOption" placeholder="Escribe una opcion y pulsa Añadir" />
+                        <button type="button" id="adminAddOption" class="ghost">+ Añadir opcion</button>
+                    </div>
+                    <div class="max-selection-row">
+                        <label>
+                            <span>¿Cuantas opciones puede seleccionar el usuario?</span>
+                            <div class="max-selection-input">
+                                <input type="number" id="adminQuestionMax" min="1" value="1" />
+                                <span class="max-selection-hint" id="adminMaxHint">(maximo 1 de 0 opciones)</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+                <button type="submit" class="primary">Añadir pregunta</button>
+            </form>
+            <div id="adminQuestionEmpty" class="notice notice-muted hidden">
+                Esta encuesta no tiene preguntas registradas todavia.
+            </div>
+            <div id="adminQuestionList" class="question-list"></div>
+            <section id="adminResponsesSection" class="responses-section hidden">
+                <h3>Respuestas recibidas</h3>
+                <p class="description">Haz clic en cada pregunta para ver/ocultar las respuestas de los encuestados.</p>
+                <div id="adminResponsesList" class="responses-list"></div>
+            </section>
+            <div class="export-section">
+                <h4>Exportar encuesta</h4>
+                <button type="button" id="adminExportBtn" class="primary">Descargar como CSV</button>
+            </div>
+        </section>
+        <div class="admin-navigation">
+            <a href="/ui/surveys" class="ghost button-link">Volver al listado</a>
+            <button type="button" id="adminSave" class="ghost">Guardar</button>
+        </div>
+    </main>
+    <script src="/static/admin.js"></script>
+</body>
+</html>

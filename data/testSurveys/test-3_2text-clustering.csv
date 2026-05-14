@@ -1,0 +1,14 @@
+TYPE,TEXT,TEXT
+Question,Topic1,Topic2
+user1,Machine learning,Artificial intelligence
+user2,Deep learning,Neural networks
+user3,Data science,Big data
+user4,Web development,Frontend
+user5,Backend,Databases
+user6,Cloud computing,DevOps
+user7,Machine learning,Data science
+user8,Web development,Backend
+user9,Artificial intelligence,Deep learning
+user10,Databases,Cloud computing
+user11,Frontend,DevOps
+user12,Big data,Neural networks
